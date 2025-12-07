@@ -1,0 +1,3 @@
+The dataset I used contains information from 194 countries, which includes geographical details, population statistics, environmental data, etc. I found this dataset on Kaggle, a website that offers thousands of datasets free to download. 
+
+During my observation, I used the function head(). info(), and describe() to better understand the dataset. I found that some columns were missing values and large ranges; some countries vary widely in their demographics and economic measures. This data was solid because it contained useful information, although there were some limitations, such as incomplete data for some fields and some unusual values. 
